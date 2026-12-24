@@ -1,0 +1,10 @@
+# model files must never be committed (6-30 GB each; GitHub rejects files over 100 MB)
+*.gguf
+*.bin
+*.safetensors
+# local run output (remove these lines if you want to publish your own logs/results)
+logs/*.csv
+results/*.csv
+results/*.md
+!results/.gitkeep
+!logs/.gitkeep

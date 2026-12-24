@@ -1,0 +1,15 @@
+# One prompt per line. Lines starting with # are ignored. Use \n for a line break inside a prompt.
+# These are the 13 prompts used in the original study (see README section 8.3).
+Introduce yourself in exactly 20 words.
+Explain artificial intelligence to a 10-year-old in three sentences.
+Give exactly five differences between AI and machine learning.
+Answer only with the number: How many letters are there in the word MISSISSIPPI?
+Write a Python function to check whether a number is prime. Include edge-case handling.
+A farmer has 17 sheep. All but 9 die. How many sheep remain?
+A bat and a ball cost ₹110 together. The bat costs ₹100 more than the ball. What is the price of the ball?
+You have three switches outside a closed room. One controls a bulb inside. You can enter the room only once. How do you identify the correct switch?
+Five machines take five minutes to make five products. How long will 100 machines take to make 100 products?
+A clock shows 3:15. What is the angle between its hour and minute hands?
+Find and explain the bug:\ndef factorial(n):\n    if n == 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(0))
+There are 12 identical-looking balls. One is either heavier or lighter than the others. Using a balance scale only three times, explain how to identify the unusual ball and determine whether it is heavier or lighter.
+A company has eight employees. Each employee must communicate with every other employee exactly once. How many unique communication pairs exist?
